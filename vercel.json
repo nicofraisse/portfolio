@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "test -s team-landing/index.html",
+  "outputDirectory": "team-landing"
+}
