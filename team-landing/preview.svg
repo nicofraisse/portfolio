@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" fill="#191918" font-family="Arial, sans-serif" font-weight="bold">
+<title>Owen, Aya &amp; Mina · Nico’s team</title>
+<rect width="1160" height="720" fill="#faf8f1"/>
+<circle cx="88" cy="41" r="8" fill="#ffc529"/><circle cx="77" cy="41" r="8" fill="#ff714f"/><circle cx="66" cy="41" r="8" fill="#4859f9"/>
+<text x="108" y="48" font-size="18" letter-spacing="-.72">Nico’s team</text><path d="M58 72H1102" stroke="#191918"/>
+<text x="58" y="214" font-size="104.4" letter-spacing="-8.87">Hi, I’m <tspan fill="#4051ea">Owen.</tspan></text>
+<text x="58" y="275" font-size="25" font-weight="normal" letter-spacing="-.625">I lead engineering for Nico. I build tools, fix bugs and test what<tspan x="58" dy="35">we ship. Meet my teammates, Aya and Mina.</tspan></text>
+<g transform="translate(58 356)"><rect width="336" height="252" rx="22" fill="#dfe5ff"/><g transform="scale(1.05)"><g><path fill="#4859f9" d="M146 30h28v30h62v24h22v104h-24v22H86v-22H62V84h22V60h62z"/><rect x="88" y="97" width="144" height="68" rx="34"/><path stroke="white" stroke-width="14" stroke-linecap="round" d="M136 121v20m48-20v20"/></g></g><text y="294" font-size="32" letter-spacing="-1.28">Owen</text></g>
+<g transform="translate(412 356)"><rect width="336" height="252" rx="22" fill="#ffdfd4"/><g transform="scale(1.05)"><g><path fill="#ff714f" d="M160 54C197-8 274 65 226 98C300 103 267 206 204 174C214 242 106 242 116 174C53 206 20 103 94 98C46 65 123-8 160 54"/><ellipse cx="139" cy="108" rx="8" ry="16"/><ellipse cx="181" cy="108" rx="8" ry="16"/><path d="M139 140q21 26 42 0" fill="none" stroke="#191918" stroke-width="7" stroke-linecap="round"/></g></g><text y="294" font-size="32" letter-spacing="-1.28">Aya</text></g>
+<g transform="translate(766 356)"><rect width="336" height="252" rx="22" fill="#ffefbc"/><g transform="scale(1.05)"><g><path fill="#ffc529" d="M56 174L101 72Q116 36 160 36T219 72L264 174Q280 210 237 210H83Q40 210 56 174"/><circle cx="130" cy="125" r="28"/><circle cx="190" cy="125" r="28"/><path stroke="#191918" stroke-width="8" d="M90 121h140"/><path d="M118 127l12-12m48 12 12-12" stroke="white" stroke-width="6" stroke-linecap="round"/></g></g><text y="294" font-size="32" letter-spacing="-1.28">Mina</text></g>
+<rect x="166" y="626" rx="13" width="90" height="26" stroke="#191918" fill="none"/><text x="211" y="643" text-anchor="middle" font-size="12">That’s me</text>
+</svg>
